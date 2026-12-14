@@ -50,4 +50,18 @@ gcc -Wall -Wextra -pedantic -pthread -o sum_array sum_array.c
 ```bash
 gcc -Wall -Wextra -pedantic -o scheduler_sim scheduler_sim.c
 ./scheduler_sim
+```
 
+# Лабораторна робота №6 Синхронізація потоків м'ютексами та семафорами
+
+### Команди компіляції та запуску
+
+```bash
+gcc -Wall -Wextra -pedantic -pthread -o race_demo race_demo.c
+./race_demo
+
+gcc -Wall -Wextra -pedantic -pthread -o race_fixed race_fixed.c
+./race_fixed
+
+gcc -Wall -Wextra -pedantic -pthread -o semaphore_demo semaphore_demo.c
+./semaphore_demo
