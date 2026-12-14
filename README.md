@@ -14,34 +14,46 @@
 ### Команди компіляції та запуску
 
 ## Завдання 1–2 (fd_demo.c):
+```bash
 gcc -Wall -Wextra -pedantic -o fd_demo fd_demo.c
 ./fd_demo
 strace -e trace=openat,read,write,lseek,close ./fd_demo
+```
 
 ## Завдання 3 (copy_file.c):
+```bash
 gcc -Wall -Wextra -pedantic -o copy_file copy_file.c
 ./copy_file notes.txt notes-copy.txt
 cmp notes.txt notes-copy.txt
+```
 
 # Лабораторна робота №3 Керування життєвим циклом процесів у C/Linux
 
 ## Завдання 1–2 (process_demo.c):
+```bash
 gcc -Wall -Wextra -pedantic -o process_demo process_demo.c
 ./process_demo
+```
 
 ## Завдання 3 (worker_children.c):
+```bash
 gcc -Wall -Wextra -pedantic -o worker_children worker_children.c
 ./worker_children
+```
 
 # Лабораторна робота №4 Створення та керування потоками POSIX Threads
 
 ## Завдання 1–2 (threads_demo.c):
+```bash
 gcc -Wall -Wextra -pedantic -pthread -o threads_demo threads_demo.c
 ./threads_demo
+```
 
 ## Завдання 3 (sum_array.c):
+```bash
 gcc -Wall -Wextra -pedantic -pthread -o sum_array sum_array.c
 ./sum_array
+```
 
 # Лабораторна робота №5 Моделювання алгоритмів планування процесора
 
