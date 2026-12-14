@@ -42,3 +42,12 @@ gcc -Wall -Wextra -pedantic -pthread -o threads_demo threads_demo.c
 ## Завдання 3 (sum_array.c):
 gcc -Wall -Wextra -pedantic -pthread -o sum_array sum_array.c
 ./sum_array
+
+# Лабораторна робота №5 Моделювання алгоритмів планування процесора
+
+### Команди компіляції та запуску
+
+```bash
+gcc -Wall -Wextra -pedantic -o scheduler_sim scheduler_sim.c
+./scheduler_sim
+
