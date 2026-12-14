@@ -32,3 +32,13 @@ gcc -Wall -Wextra -pedantic -o process_demo process_demo.c
 ## Завдання 3 (worker_children.c):
 gcc -Wall -Wextra -pedantic -o worker_children worker_children.c
 ./worker_children
+
+# Лабораторна робота №4 Створення та керування потоками POSIX Threads
+
+## Завдання 1–2 (threads_demo.c):
+gcc -Wall -Wextra -pedantic -pthread -o threads_demo threads_demo.c
+./threads_demo
+
+## Завдання 3 (sum_array.c):
+gcc -Wall -Wextra -pedantic -pthread -o sum_array sum_array.c
+./sum_array
