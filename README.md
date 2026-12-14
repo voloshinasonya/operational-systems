@@ -13,6 +13,7 @@
 ### Команди компіляції та запуску
 
 **Завдання 1–2 (`fd_demo.c`):**
+
 ```bash
 gcc -Wall -Wextra -pedantic -o fd_demo fd_demo.c
 ./fd_demo
