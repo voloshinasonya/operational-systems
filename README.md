@@ -18,7 +18,7 @@ gcc -Wall -Wextra -pedantic -o fd_demo fd_demo.c
 ./fd_demo
 strace -e trace=openat,read,write,lseek,close ./fd_demo
 
-**Завдання 3 (copy_file.c):**
+Завдання 3 (copy_file.c):
 gcc -Wall -Wextra -pedantic -o copy_file copy_file.c
 ./copy_file notes.txt notes-copy.txt
 cmp notes.txt notes-copy.txt
