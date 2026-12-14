@@ -12,9 +12,7 @@
 ## Лабораторна робота №2
 ### Команди компіляції та запуску
 
-**Завдання 1–2 (`fd_demo.c`):**
-
-```bash
+Завдання 1–2 (fd_demo.c):
 gcc -Wall -Wextra -pedantic -o fd_demo fd_demo.c
 ./fd_demo
 strace -e trace=openat,read,write,lseek,close ./fd_demo
