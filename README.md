@@ -9,7 +9,7 @@
 - Поточний каталог (`pwd`): /home/admin1
 - Користувач (`whoami`): admin1
 
-## Лабораторна робота №2
+# Лабораторна робота №2
 ### Команди компіляції та запуску
 
 ## Завдання 1–2 (fd_demo.c):
@@ -22,12 +22,12 @@ gcc -Wall -Wextra -pedantic -o copy_file copy_file.c
 ./copy_file notes.txt notes-copy.txt
 cmp notes.txt notes-copy.txt
 
-## Лабораторна робота №3
+# Лабораторна робота №3
 
-# Завдання 1–2 (process_demo.c):
+## Завдання 1–2 (process_demo.c):
 gcc -Wall -Wextra -pedantic -o process_demo process_demo.c
 ./process_demo
 
-# Завдання 3 (worker_children.c):
+## Завдання 3 (worker_children.c):
 gcc -Wall -Wextra -pedantic -o worker_children worker_children.c
 ./worker_children
